@@ -1,3 +1,5 @@
 *.kubeconfig
 *.key
 .env
+.obsidian
+.DS_Store
